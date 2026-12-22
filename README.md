@@ -33,3 +33,5 @@ To proceed, click **More info** → **Run anyway**.
 
 - **Built by:** ArcAnum
 - **Tested by:** j0e223, Leebo123
+- Only download the Poe2.Market.Setup.1.0.0.exe
+The other can be ignored. 
